@@ -1,0 +1,85 @@
+Brand,Category,Error Code,Count
+jetbahis,login_error,unauthorized,313155
+discountcasino,login_error,unauthorized,249361
+hovarda,login_error,unauthorized,123420
+davegas,login_error,unauthorized,101121
+rexbet,login_error,unauthorized,96564
+slotbon,login_error,unauthorized,95595
+vidavegas,login_error,unauthorized,77077
+betroad,login_error,unauthorized,75720
+intobet,login_error,unauthorized,70290
+genzobet,login_error,unauthorized,68254
+bluffbet,login_error,unauthorized,44889
+davegas,login_error,unauthorized,39072
+betchip,login_error,unauthorized,38684
+betelli,login_error,unauthorized,35484
+milyar,login_error,unauthorized,27341
+jetbahis,login_error,inactive,12604
+vidavegas,login_error,inactive,8241
+jetbahis,login_error,unauthorized,6496
+rexbet,login_error,unauthorized,5235
+bluffbet,login_error,inactive,5042
+davegas,login_error,inactive,4557
+discountcasino,login_error,inactive,4460
+slotbon,login_error,inactive,4363
+slotbon,login_error,unauthorized,4072
+hovarda,login_error,inactive,3684
+davegas,login_error,inactive,3393
+rexbet,login_error,inactive,2618
+discountcasino,login_error,(not set),2133
+discountcasino,login_error,unauthorized,2036
+jetbahis,login_error,inactive,1745
+jetbahis,login_error,(not set),1551
+discountcasino,login_error,inactive,970
+rexbet,login_error,inactive,970
+bluffbet,login_error,inactive,873
+davegas,login_error,inactive,873
+intobet,login_error,inactive,873
+jetbahis,login_error,(not set),873
+vidavegas,login_error,unauthorized,873
+discountcasino,login_error,inactive,776
+vidavegas,login_error,unauthorized,679
+betroad,login_error,(not set),582
+betroad,login_error,inactive,582
+betroad,login_error,unauthorized,582
+intobet,login_error,inactive,582
+genzobet,login_error,inactive,485
+betchip,login_error,inactive,388
+betelli,login_error,inactive,388
+bluffbet,login_error,unauthorized,388
+genzobet,login_error,(not set),388
+jetbahis,login_error,(not set),388
+rexbet,login_error,(not set),388
+rexbet,login_error,inactive,388
+betelli,login_error,(not set),291
+davegas,login_error,inactive,291
+hovarda,login_error,inactive,291
+milyar,login_error,inactive,291
+rexbet,login_error,(not set),291
+betelli,login_error,(not set),194
+bluffbet,login_error,(not set),194
+genzobet,login_error,(not set),194
+genzobet,login_error,unauthorized,194
+hovarda,login_error,(not set),194
+hovarda,login_error,unauthorized,194
+intobet,login_error,(not set),194
+jetbahis,login_error,(not set),194
+jetbahis,login_error,inactive,194
+milyar,login_error,inactive,194
+vidavegas,login_error,(not set),194
+betchip,login_error,(not set),97
+davegas,login_error,(not set),97
+genzobet,login_error,inactive,97
+hovarda,login_error,(not set),97
+hovarda,login_error,(not set),97
+hovarda,login_error,Internal Server Error,97
+hovarda,login_error,inactive,97
+hovarda,login_error,inactive,97
+intobet,login_error,(not set),97
+intobet,login_error,inactive,97
+jetbahis,login_error,Internal Server Error,97
+milyar,login_error,unauthorized,97
+rexbet,login_error,inactive,97
+slotbon,login_error,(not set),97
+vidavegas,login_error,(not set),97
+vidavegas,login_error,invalid_request,97

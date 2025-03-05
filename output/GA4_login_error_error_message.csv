@@ -1,0 +1,85 @@
+Brand,Category,Error Message,Count
+jetbahis,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",313155
+discountcasino,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",249361
+hovarda,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",123420
+davegas,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",101121
+rexbet,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",96564
+slotbon,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",95595
+vidavegas,login_error,"Nome de usuário ou senha incorretos, por gentileza, tente novamente.",77077
+betroad,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",75720
+intobet,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",70290
+genzobet,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",68254
+bluffbet,login_error,"Username or password is incorrect, please try again.",44889
+davegas,login_error,"Username or password is incorrect, please try again.",39072
+betchip,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",38684
+betelli,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",35484
+milyar,login_error,"Kullanıcı adı veya şifre yanlış, lütfen tekrar deneyin.",27341
+jetbahis,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",12604
+vidavegas,login_error,LOGIN.message:self-exclusion,8241
+jetbahis,login_error,"Username or password is incorrect, please try again.",6496
+rexbet,login_error,"Username or password is incorrect, please try again.",5235
+bluffbet,login_error,LOGIN.message:self-exclusion,5042
+davegas,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",4557
+discountcasino,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",4460
+slotbon,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",4363
+slotbon,login_error,"Username or password is incorrect, please try again.",4072
+hovarda,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",3684
+davegas,login_error,LOGIN.message:self-exclusion,3393
+rexbet,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",2618
+discountcasino,login_error,Hata! Lütfen tekrar deneyin.,2133
+discountcasino,login_error,"Username or password is incorrect, please try again.",2036
+jetbahis,login_error,LOGIN.message:self-exclusion,1745
+jetbahis,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",1551
+discountcasino,login_error,LOGIN.message:self-exclusion,970
+rexbet,login_error,LOGIN.message:self-exclusion,970
+bluffbet,login_error,"Something went wrong, please try again.",873
+davegas,login_error,"Something went wrong, please try again.",873
+intobet,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",873
+jetbahis,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",873
+vidavegas,login_error,"Username or password is incorrect, please try again.",873
+discountcasino,login_error,"Bir sorun oluştu, lütfen müşteri hizmetleri ile iletişime geçiniz.",776
+vidavegas,login_error,"El nombre de usuario o la contraseña son incorrectos, inténtalo de nuevo.",679
+betroad,login_error,"Bir sorun oluştu, lütfen tekrar deneyin.",582
+betroad,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",582
+betroad,login_error,"Username or password is incorrect, please try again.",582
+intobet,login_error,"Something went wrong, please try again.",582
+genzobet,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",485
+betchip,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",388
+betelli,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",388
+bluffbet,login_error,"Le nom d'utilisateur ou le mot de passe est incorrect, veuillez réessayer.",388
+genzobet,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",388
+jetbahis,login_error,"Bir sorun oluştu, lütfen tekrar deneyin.",388
+rexbet,login_error,"Bir sorun oluştu, lütfen tekrar deneyin.",388
+rexbet,login_error,"Something went wrong, please try again.",388
+betelli,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",291
+davegas,login_error,"An error occurred, please contact customer service.",291
+hovarda,login_error,"An error occurred, please contact customer service.",291
+milyar,login_error,LOGIN.message:self-exclusion,291
+rexbet,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",291
+betelli,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",194
+bluffbet,login_error,"Something went wrong, please try again.",194
+genzobet,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",194
+genzobet,login_error,"Username or password is incorrect, please try again.",194
+hovarda,login_error,"Bir sorun oluştu, lütfen tekrar deneyin.",194
+hovarda,login_error,"Username or password is incorrect, please try again.",194
+intobet,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",194
+jetbahis,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",194
+jetbahis,login_error,"Something went wrong, please try again.",194
+milyar,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",194
+vidavegas,login_error,"Algo deu errado, por gentileza, tente novamente.",194
+betchip,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",97
+davegas,login_error,"Something went wrong, please try again.",97
+genzobet,login_error,LOGIN.message:self-exclusion,97
+hovarda,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",97
+hovarda,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",97
+hovarda,login_error,"Bir sorun oluştu, lütfen tekrar deneyin.",97
+hovarda,login_error,"Bir sorun oluştu, lütfen müşteri hizmetleri ile iletişime geçiniz.",97
+hovarda,login_error,LOGIN.message:self-exclusion,97
+intobet,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",97
+intobet,login_error,LOGIN.message:self-exclusion,97
+jetbahis,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",97
+milyar,login_error,"Username or password is incorrect, please try again.",97
+rexbet,login_error,"Bir sorun oluştu, lütfen müşteri hizmetleri ile iletişime geçiniz.",97
+slotbon,login_error,"Bir şeyler ters gitti, lütfen tekrar deneyin.",97
+vidavegas,login_error,"Algo deu errado, por gentileza, tente novamente.",97
+vidavegas,login_error,"Algo deu errado, por gentileza, tente novamente.",97
